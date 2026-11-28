@@ -1,8 +1,13 @@
 {
   "source": "The Hacker News",
   "source_url": "https://thehackernews.com/",
-  "updated": "2026-11-28T08:02:20Z",
+  "updated": "2026-11-28T17:38:48Z",
   "items": [
+    {
+      "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+      "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+      "date": "2026-11-28"
+    },
     {
       "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
       "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
@@ -56,11 +61,6 @@
     {
       "title": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
       "url": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
-      "date": "2026-11-26"
-    },
-    {
-      "title": "Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products",
-      "url": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html",
       "date": "2026-11-26"
     }
   ]
