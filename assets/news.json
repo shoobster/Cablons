@@ -1,67 +1,67 @@
 {
   "source": "The Hacker News",
   "source_url": "https://thehackernews.com/",
-  "updated": "2026-12-03T02:39:12Z",
+  "updated": "2026-12-04T04:32:46Z",
   "items": [
     {
-      "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
-      "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
-      "date": "2026-12-02"
+      "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+      "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+      "date": "2026-12-03"
     },
     {
-      "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
-      "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
-      "date": "2026-12-02"
+      "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+      "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+      "date": "2026-12-03"
     },
     {
-      "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
-      "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
-      "date": "2026-12-02"
+      "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+      "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+      "date": "2026-12-03"
     },
     {
-      "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
-      "url": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
-      "date": "2026-12-02"
+      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+      "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+      "date": "2026-12-03"
     },
     {
-      "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
-      "url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
-      "date": "2026-12-02"
+      "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+      "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+      "date": "2026-12-03"
     },
     {
-      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
-      "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
-      "date": "2026-12-02"
+      "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+      "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+      "date": "2026-12-03"
     },
     {
-      "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
-      "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
-      "date": "2026-12-01"
+      "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+      "url": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+      "date": "2026-12-03"
     },
     {
-      "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
-      "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
-      "date": "2026-12-01"
+      "title": "Patches Take Weeks, Here's What to Do Until Then",
+      "url": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
+      "date": "2026-12-03"
     },
     {
-      "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
-      "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
-      "date": "2026-12-01"
+      "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+      "date": "2026-12-03"
     },
     {
-      "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
-      "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
-      "date": "2026-12-01"
+      "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+      "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+      "date": "2026-12-03"
     },
     {
-      "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
-      "url": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
-      "date": "2026-12-01"
+      "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
+      "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+      "date": "2026-12-03"
     },
     {
-      "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
-      "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
-      "date": "2026-12-01"
+      "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+      "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+      "date": "2026-12-03"
     }
   ]
 }
