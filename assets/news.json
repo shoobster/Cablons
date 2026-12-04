@@ -1,8 +1,43 @@
 {
   "source": "The Hacker News",
   "source_url": "https://thehackernews.com/",
-  "updated": "2026-12-04T04:32:46Z",
+  "updated": "2026-12-04T15:03:12Z",
   "items": [
+    {
+      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+      "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+      "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+      "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+      "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+      "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+      "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+      "date": "2026-12-04"
+    },
     {
       "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
       "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
@@ -26,41 +61,6 @@
     {
       "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
       "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
-      "date": "2026-12-03"
-    },
-    {
-      "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
-      "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
-      "date": "2026-12-03"
-    },
-    {
-      "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
-      "url": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
-      "date": "2026-12-03"
-    },
-    {
-      "title": "Patches Take Weeks, Here's What to Do Until Then",
-      "url": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
-      "date": "2026-12-03"
-    },
-    {
-      "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
-      "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
-      "date": "2026-12-03"
-    },
-    {
-      "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
-      "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
-      "date": "2026-12-03"
-    },
-    {
-      "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
-      "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
-      "date": "2026-12-03"
-    },
-    {
-      "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
-      "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
       "date": "2026-12-03"
     }
   ]
