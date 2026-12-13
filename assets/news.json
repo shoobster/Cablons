@@ -1,8 +1,13 @@
 {
   "source": "The Hacker News",
   "source_url": "https://thehackernews.com/",
-  "updated": "2026-12-12T22:28:13Z",
+  "updated": "2026-12-13T13:36:06Z",
   "items": [
+    {
+      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+      "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+      "date": "2026-12-13"
+    },
     {
       "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
       "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
@@ -56,11 +61,6 @@
     {
       "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
       "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
-      "date": "2026-12-11"
-    },
-    {
-      "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
-      "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
       "date": "2026-12-11"
     }
   ]
