@@ -1,8 +1,28 @@
 {
   "source": "The Hacker News",
   "source_url": "https://thehackernews.com/",
-  "updated": "2026-12-24T01:33:36Z",
+  "updated": "2026-12-24T10:40:27Z",
   "items": [
+    {
+      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+      "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+      "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+      "date": "2026-12-24"
+    },
     {
       "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
       "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
@@ -41,26 +61,6 @@
     {
       "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
       "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
-      "date": "2026-12-23"
-    },
-    {
-      "title": "Why Helpdesk Verification Has to Work Both Ways",
-      "url": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
-      "date": "2026-12-23"
-    },
-    {
-      "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
-      "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
-      "date": "2026-12-23"
-    },
-    {
-      "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
-      "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
-      "date": "2026-12-23"
-    },
-    {
-      "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
-      "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
       "date": "2026-12-23"
     }
   ]
