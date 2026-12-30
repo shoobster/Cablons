@@ -1,8 +1,18 @@
 {
   "source": "The Hacker News",
   "source_url": "https://thehackernews.com/",
-  "updated": "2026-12-29T23:45:59Z",
+  "updated": "2026-12-30T06:49:03Z",
   "items": [
+    {
+      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+      "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+      "date": "2026-12-30"
+    },
     {
       "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
       "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
@@ -51,16 +61,6 @@
     {
       "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
       "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
-      "date": "2026-12-29"
-    },
-    {
-      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
-      "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
-      "date": "2026-12-29"
-    },
-    {
-      "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
-      "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
       "date": "2026-12-29"
     }
   ]
