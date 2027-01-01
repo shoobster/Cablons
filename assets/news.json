@@ -1,8 +1,23 @@
 {
   "source": "The Hacker News",
   "source_url": "https://thehackernews.com/",
-  "updated": "2027-01-01T07:14:15Z",
+  "updated": "2027-01-01T17:35:31Z",
   "items": [
+    {
+      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+      "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+      "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+      "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+      "date": "2027-01-01"
+    },
     {
       "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
       "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
@@ -46,21 +61,6 @@
     {
       "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
       "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
-      "date": "2026-12-31"
-    },
-    {
-      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
-      "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
-      "date": "2026-12-31"
-    },
-    {
-      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
-      "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
-      "date": "2026-12-31"
-    },
-    {
-      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
-      "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
       "date": "2026-12-31"
     }
   ]
